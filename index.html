@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HR Editing Team</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:22px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#ddd;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#6c63ff;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:600px;
+opacity:0.8;
+margin-bottom:30px;
+}
+
+.btn{
+padding:14px 34px;
+background:#6c63ff;
+border:none;
+border-radius:30px;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+
+.section{
+padding:90px 8%;
+text-align:center;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#161616;
+padding:30px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:#1f1f1f;
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.video iframe{
+width:100%;
+height:200px;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact-box{
+max-width:500px;
+margin:auto;
+margin-top:40px;
+background:#161616;
+padding:35px;
+border-radius:10px;
+}
+
+.contact-box p{
+margin:12px 0;
+}
+
+.contact-box input,
+.contact-box textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+background:#222;
+color:white;
+}
+
+.contact-box button{
+margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:80px;
+padding:40px;
+background:#111;
+text-align:center;
+font-size:14px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">HR Editing Team</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Professional Video Editing for Creators</h1>
+
+<p>
+We help YouTubers, brands and content creators transform raw footage into engaging,
+high-retention videos that grow their audience.
+</p>
+
+<button class="btn">View Our Work</button>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section" id="services">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>YouTube Editing</h3>
+<p>High quality long-form editing with motion graphics, sound design and storytelling.</p>
+</div>
+
+<div class="card">
+<h3>Short Form Content</h3>
+<p>Viral edits for Reels, Shorts and TikTok with captions, hooks and fast pacing.</p>
+</div>
+
+<div class="card">
+<h3>Podcast Editing</h3>
+<p>Multi-camera editing, audio cleanup and highlight clips for social media.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section class="section" id="portfolio">
+
+<h2>Our Work</h2>
+
+<div class="portfolio">
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="contact-box">
+
+<p><strong>Email:</strong> hreditingteam@gmail.com</p>
+<p><strong>Phone:</strong> +91 8092835857</p>
+
+<form action="mailto:hreditingteam@gmail.com" method="post" enctype="text/plain">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="4" placeholder="Your Message"></textarea>
+
+<button class="btn">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 HR Editing Team</p>
+<p>Email: hreditingteam@gmail.com | Phone: +91 8092835857</p>
+
+</footer>
+
+</body>
+</html>
